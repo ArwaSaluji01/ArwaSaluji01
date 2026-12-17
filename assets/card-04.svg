@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="214" viewBox="0 0 470 214" font-family="'JetBrains Mono','SF Mono',SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" role="img" aria-label="Monocular Depth Estimation — COMPUTER VISION">
+<title>Monocular Depth Estimation — COMPUTER VISION</title>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#16232C" stroke-width="1"/></pattern>
+<linearGradient id="fadeR" x1="0" x2="1"><stop offset="0" stop-color="#0B1015" stop-opacity="0"/><stop offset="1" stop-color="#0B1015" stop-opacity="0.9"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="469" height="213" fill="#101820" stroke="#1E2D38"/>
+<rect x="0.5" y="0.5" width="469" height="213" fill="url(#grid)" opacity="0.6"/>
+<rect x="0" y="0" width="470" height="3" fill="#45C9A5"/>
+<rect x="20" y="20" width="64" height="22" fill="#45C9A5" fill-opacity="0.14" stroke="#45C9A5"/>
+<text x="52" y="35" font-size="11" fill="#45C9A5" font-weight="700" letter-spacing="1" text-anchor="middle" >MOD-04</text>
+<text x="96" y="35" font-size="10" fill="#8FA0AC" font-weight="400" letter-spacing="2" text-anchor="start" >COMPUTER VISION</text>
+<text x="20" y="70" font-size="15" fill="#F4F4F4" font-weight="700" letter-spacing="0" text-anchor="start" >Monocular Depth Estimation</text>
+<line x1="20" y1="82" x2="450" y2="82" stroke="#1E2D38"/>
+<text x="20" y="104" font-size="11.5" fill="#8FA0AC" font-weight="400" letter-spacing="0" text-anchor="start" >Pretrained Depth Anything V2 on NYU Depth V2.</text>
+<text x="20" y="122" font-size="11.5" fill="#8FA0AC" font-weight="400" letter-spacing="0" text-anchor="start" >RGB-D preprocessing, depth-map visualisation,</text>
+<text x="20" y="140" font-size="11.5" fill="#8FA0AC" font-weight="400" letter-spacing="0" text-anchor="start" >quantitative evaluation and automated tests.</text>
+<rect x="20" y="160" width="125.1" height="20" rx="2" fill="none" stroke="#45C9A5" stroke-opacity="0.55"/><text x="82.55" y="173.675" font-size="10.5" fill="#C9D4DB" font-weight="400" letter-spacing="0" text-anchor="middle" >Depth Anything V2</text>
+<rect x="153.1" y="160" width="93.6" height="20" rx="2" fill="none" stroke="#45C9A5" stroke-opacity="0.55"/><text x="199.89999999999998" y="173.675" font-size="10.5" fill="#C9D4DB" font-weight="400" letter-spacing="0" text-anchor="middle" >NYU Depth V2</text>
+<rect x="254.7" y="160" width="49.5" height="20" rx="2" fill="none" stroke="#45C9A5" stroke-opacity="0.55"/><text x="279.45" y="173.675" font-size="10.5" fill="#C9D4DB" font-weight="400" letter-spacing="0" text-anchor="middle" >Tests</text>
+<line x1="20" y1="192" x2="450" y2="192" stroke="#1E2D38"/>
+<text x="20" y="206" font-size="10" fill="#8FA0AC" font-weight="400" letter-spacing="2" text-anchor="start" >04 / 06</text>
+<text x="450" y="206" font-size="10" fill="#45C9A5" font-weight="700" letter-spacing="2" text-anchor="end" >VIEW REPOSITORY ↗</text>
+<path d="M0 12V0H12 M458 0H470V12 M470 202V214H458 M12 214H0V202" fill="none" stroke="#45C9A5" stroke-width="1.5"/>
+</svg>

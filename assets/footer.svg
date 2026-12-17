@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="80" viewBox="0 0 960 80" font-family="'JetBrains Mono','SF Mono',SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" role="img" aria-label="End of transmission">
+<title>End of transmission</title>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#16232C" stroke-width="1"/></pattern>
+<linearGradient id="fadeR" x1="0" x2="1"><stop offset="0" stop-color="#0B1015" stop-opacity="0"/><stop offset="1" stop-color="#0B1015" stop-opacity="0.9"/></linearGradient>
+</defs>
+<rect width="960" height="80" fill="#0B1015"/>
+<rect width="960" height="80" fill="url(#grid)"/>
+<line x1="0" y1="14" x2="960" y2="14" stroke="#1E2D38"/>
+<rect x="330.0" y="2" width="300" height="24" fill="#0B1015"/>
+<text x="480.0" y="19" font-size="11" fill="#36BFD1" font-weight="700" letter-spacing="4" text-anchor="middle" >END OF TRANSMISSION // AS-001</text>
+<text x="480.0" y="56" font-size="10.5" fill="#8FA0AC" font-weight="400" letter-spacing="3" text-anchor="middle" >CURIOUS BY NATURE.  ANALYTICAL BY HABIT.  BUILDING BY CHOICE.</text>
+</svg>
