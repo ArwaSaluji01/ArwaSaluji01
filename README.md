@@ -1,289 +1,72 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0B1015&height=155&section=header&text=ARWA%20SALUJI&fontSize=48&fontColor=F4F4F4&fontAlignY=43&desc=OP-DEV%20%2F%2F%20AI%20%26%20ML%20ENGINEERING&descSize=12&descAlignY=70&descColor=36BFD1](https://capsule-render.vercel.app/api?type=rect\&color=0B1015\&height=155\&section=header\&text=ARWA%20SALUJI\&fontSize=48\&fontColor=F4F4F4\&fontAlignY=43\&desc=OP-DEV%20%2F%2F%20AI%20%26%20ML%20ENGINEERING\&descSize=12\&descAlignY=70\&descColor=36BFD1)" width="100%" />
+<img src="assets/banner.svg" alt="Arwa Saluji — AI / ML Engineering" width="100%" />
 
-\</div>
+<a href="mailto:arwasalujiwork@gmail.com"><img src="assets/contact-email.svg" alt="Email arwasalujiwork@gmail.com" width="55%" /></a>
+<a href="https://linkedin.com/in/arwasalujiwala/"><img src="assets/contact-linkedin.svg" alt="LinkedIn" width="21%" /></a>
+<a href="https://github.com/ArwaSaluji01?tab=repositories"><img src="assets/contact-github.svg" alt="GitHub repositories" width="21%" /></a>
 
-\<table> \<tr> \<td width="65%" valign="top">
+<br/>
 
-\<sub>● OP-DEV // FIELD SYNTH · AS-001\</sub>
+**AI/ML undergraduate who builds models from the inside out** — implementing architectures, running evaluations and shipping tested, reproducible ML systems across NLP, LLMs, Computer Vision and Deep Learning.
 
-# Curious mind, building intelligent things.
+</div>
 
-AI/ML undergraduate interested in understanding intelligent systems from the inside out.
+<br/>
 
-I work across **NLP, LLMs, Computer Vision and Deep Learning** — building models, implementing architectures, experimenting with research ideas and engineering practical ML systems.
+<img src="assets/sec-projects.svg" alt="01 — Featured systems" width="100%" />
 
-I enjoy the space between theoretical understanding and real-world implementation.
+<div align="center">
 
-\<sub>LOCATION: PUNE, INDIA\</sub>
+<a href="https://github.com/ArwaSaluji01/Multi-Object-Tracking-and-Trajectory-Analysis"><img src="assets/card-01.svg" alt="Multi-Object Tracking &amp; Trajectory Analysis — view repository" width="49%" /></a>
+<a href="https://github.com/ArwaSaluji01/Retrieval-Augmented-Generation"><img src="assets/card-02.svg" alt="Retrieval-Augmented Generation — view repository" width="49%" /></a>
+<br/>
+<a href="https://github.com/ArwaSaluji01/Financial-Complaint-Intelligence-CFPB"><img src="assets/card-03.svg" alt="Financial Complaint Intelligence — view repository" width="49%" /></a>
+<a href="https://github.com/ArwaSaluji01/Monocular-Depth-Estimation"><img src="assets/card-04.svg" alt="Monocular Depth Estimation — view repository" width="49%" /></a>
+<br/>
+<a href="https://github.com/ArwaSaluji01/BERT-Deep-Bidirectional-Transformers"><img src="assets/card-05.svg" alt="Mini-BERT: Pretraining from Scratch — view repository" width="49%" /></a>
+<a href="https://github.com/ArwaSaluji01/Auto-Encoding-Variational-Bayes"><img src="assets/card-06.svg" alt="Auto-Encoding Variational Bayes — view repository" width="49%" /></a>
 
-\</td> \<td width="35%" valign="middle" align="center">
+<a href="https://github.com/ArwaSaluji01?tab=repositories"><b>EXPLORE ALL REPOSITORIES →</b></a>
 
-\<img src="[https://img.shields.io/badge/CORE-NLP%20%2F%20LLMs-36BFD1?style=for-the-badge&labelColor=101820](https://img.shields.io/badge/CORE-NLP%20%2F%20LLMs-36BFD1?style=for-the-badge\&labelColor=101820)" />\<br/>
-\<img src="[https://img.shields.io/badge/VISION-COMPUTER%20VISION-45C9A5?style=for-the-badge&labelColor=101820](https://img.shields.io/badge/VISION-COMPUTER%20VISION-45C9A5?style=for-the-badge\&labelColor=101820)" />\<br/>
-\<img src="[https://img.shields.io/badge/ENGINE-DEEP%20LEARNING-F36B3B?style=for-the-badge&labelColor=101820](https://img.shields.io/badge/ENGINE-DEEP%20LEARNING-F36B3B?style=for-the-badge\&labelColor=101820)" />
+</div>
 
-\<br/>\<br/>
+<br/>
 
-\<sub>CH.01 // CURRENT FOCUS\</sub>
+<img src="assets/sec-stack.svg" alt="02 — Capability matrix" width="100%" />
 
-**Research · Experimentation · Engineering**
+<img src="assets/stack.svg" alt="Capability matrix: ML and deep learning, NLP and generative AI, computer vision, data and engineering" width="100%" />
 
-\</td> \</tr> \</table>
+<br/><br/>
 
-\<table> \<tr> \<td align="center" width="25%"> \<sub>CH.01 // DOMAIN\</sub>\<br/> \*\*NLP & LLMs\*\* \</td> \<td align="center" width="25%"> \<sub>CH.02 // DOMAIN\</sub>\<br/> \*\*Computer Vision\*\* \</td> \<td align="center" width="25%"> \<sub>CH.03 // DOMAIN\</sub>\<br/> \*\*Deep Learning\*\* \</td> \<td align="center" width="25%"> \<sub>CH.04 // DOMAIN\</sub>\<br/> \*\*ML Engineering\*\* \</td> \</tr> \</table>
+<img src="assets/sec-workflow.svg" alt="03 — Operating procedure" width="100%" />
 
-\<div align="center">
+<img src="assets/workflow.svg" alt="Workflow: understand, implement, evaluate, iterate" width="100%" />
 
+I like projects that go past wiring libraries together: understanding the architecture, implementing the components, investigating failure cases and making fair comparisons. Currently exploring efficient fine-tuning and model evaluation, better retrieval and grounded generation, visual representation learning, and reproducible, deployable ML pipelines.
 
-\
+<br/>
 
+<img src="assets/sec-offduty.svg" alt="04 — Off-duty" width="100%" />
 
-\</div>
+Reading, writing, visual design and building handmade things that have nothing to do with ML. Curiosity tends to find its way into everything I do.
 
----
+<br/>
 
-\<sub>PATCH 01 // TECHNICAL ARSENAL\</sub>
+<div align="center">
 
-## Capabilities & Stack
+<a href="mailto:arwasalujiwork@gmail.com"><img src="assets/cta.svg" alt="Have something interesting to build? Email arwasalujiwork@gmail.com" width="100%" /></a>
 
-\<table> \<tr> \<td width="50%" valign="top">
+<img src="assets/footer.svg" alt="End of transmission" width="100%" />
 
-**01 / MACHINE LEARNING**
+</div>
 
-\<img src="[https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn](https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn)" />
+<details>
+<summary>Plain-text version (for screen readers and quick copy)</summary>
 
-Machine Learning · Deep Learning · Neural Networks · Model Evaluation · Data Processing
+**Arwa Saluji** — AI/ML undergraduate, Pune, India. Open to AI/ML internships, engineering roles and research collaborations.
+Email: arwasalujiwork@gmail.com · [LinkedIn](https://linkedin.com/in/arwasalujiwala/) · [GitHub](https://github.com/ArwaSaluji01)
 
-**02 / NLP & GENERATIVE AI**
+Projects: [Multi-Object Tracking & Trajectory Analysis](https://github.com/ArwaSaluji01/Multi-Object-Tracking-and-Trajectory-Analysis) · [Retrieval-Augmented Generation](https://github.com/ArwaSaluji01/Retrieval-Augmented-Generation) · [Financial Complaint Intelligence](https://github.com/ArwaSaluji01/Financial-Complaint-Intelligence-CFPB) · [Monocular Depth Estimation](https://github.com/ArwaSaluji01/Monocular-Depth-Estimation) · [Mini-BERT: Pretraining from Scratch](https://github.com/ArwaSaluji01/BERT-Deep-Bidirectional-Transformers) · [Auto-Encoding Variational Bayes](https://github.com/ArwaSaluji01/Auto-Encoding-Variational-Bayes)
 
-\<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" />
-
-Transformers · BERT · RoBERTa · RAG · LoRA · Semantic Search · Embeddings · Extractive QA
-
-\</td>
-\<td width="50%" valign="top">
-
-**03 / COMPUTER VISION**
-
-\<img src="[https://skillicons.dev/icons?i=opencv](https://skillicons.dev/icons?i=opencv)" />
-
-Object Detection · Multi-Object Tracking · ByteTrack · Depth Estimation · Image Processing
-
-**04 / DATA & ENGINEERING**
-
-\<img src="[https://skillicons.dev/icons?i=postgres,docker,git,github,fastapi](https://skillicons.dev/icons?i=postgres,docker,git,github,fastapi)" />
-
-Pandas · NumPy · SQL · FAISS · Streamlit · FastAPI · Data Pipelines · Testing
-
-\</td>
-\</tr>
-\</table>
-
----
-
-\<sub>PATCH 02 // SELECTED REPOSITORIES\</sub>
-
-## Systems I've Built
-
-*Selected implementations, experiments and applied engineering projects.*
-
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-**\<sub>MOD-01 // COMPUTER VISION\</sub>**
-
-### Multi-Object Tracking & Trajectory Analysis
-
-YOLO11n + ByteTrack pipeline for multi-object tracking, trajectory reconstruction and movement analytics.
-
-- MOT17 evaluation with TrackEval
-- Automated testing and CI
-- Object tracking and trajectory analysis
-
-[VIEW REPOSITORY ↗](https://github.com/ArwaSaluji01/Multi-Object-Tracking-and-Trajectory-Analysis)
-
-\</td>
-\<td width="50%" valign="top">
-
-**\<sub>MOD-02 // APPLIED NLP\</sub>**
-
-### Financial Complaint Intelligence
-
-An end-to-end NLP system for understanding and classifying financial consumer complaints.
-
-- Multi-class text classification
-- Classical ML and Transformer comparisons
-- Data preprocessing and interactive application
-
-[VIEW REPOSITORY ↗](https://github.com/ArwaSaluji01/Financial-Complaint-Intelligence-CFPB)
-
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
-
-**\<sub>MOD-03 // GENERATIVE AI\</sub>**
-
-### Retrieval-Augmented Generation
-
-A document question-answering system combining semantic retrieval with generative language models.
-
-- Sentence Transformers
-- FAISS vector search
-- FLAN-T5 generation
-- Retrieval-depth experiments
-
-[VIEW REPOSITORY ↗](https://github.com/ArwaSaluji01/Retrieval-Augmented-Generation)
-
-\</td>
-\<td width="50%" valign="top">
-
-**\<sub>MOD-04 // TRANSFORMER ARCHITECTURES\</sub>**
-
-### Mini-BERT: Pretraining from Scratch
-
-A compact BERT-style Transformer implementation exploring bidirectional representation learning.
-
-- Custom WordPiece tokenizer
-- Masked Language Modeling
-- Next Sentence Prediction
-- Downstream evaluation
-
-[VIEW REPOSITORY ↗](https://github.com/ArwaSaluji01/BERT-Deep-Bidirectional-Transformers)
-
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
-
-**\<sub>MOD-05 // COMPUTER VISION\</sub>**
-
-### Monocular Depth Estimation
-
-Monocular depth estimation using pretrained Depth Anything V2 on NYU Depth V2.
-
-- RGB-D preprocessing
-- Depth-map visualization
-- Quantitative evaluation
-- Automated tests
-
-[VIEW REPOSITORY ↗](https://github.com/ArwaSaluji01/Monocular-Depth-Estimation)
-
-\</td> \<td width="50%" valign="top">
-
-**\<sub>MOD-06 // GENERATIVE MODELING\</sub>**
-
-### Auto-Encoding Variational Bayes
-
-From-scratch implementation of Variational Autoencoders and their underlying optimization framework.
-
-- Encoder-decoder architecture
-- Reparameterization trick
-- ELBO optimization
-- Latent-space experiments
-
-[VIEW REPOSITORY ↗](https://github.com/ArwaSaluji01/Auto-Encoding-Variational-Bayes)
-
-\</td>
-\</tr>
-\</table>
-
-\<div align="center">
-
-[ EXPLORE ALL REPOSITORIES →](https://github.com/ArwaSaluji01?tab=repositories)
-
-\</div>
-
----
-
-\<sub>PATCH 03 // ENGINEERING PHILOSOPHY\</sub>
-
-## How I Approach Building
-
-\<table>
-\<tr>
-\<td width="25%" align="center">
-\<sub>01\</sub>\<br/>
-\*\*UNDERSTAND\*\*
-\<br/>\<sub>Research the architecture and underlying concepts.\</sub>
-\</td>
-\<td width="25%" align="center">
-\<sub>02\</sub>\<br/>
-\*\*IMPLEMENT\*\*
-\<br/>\<sub>Build modular, reproducible systems.\</sub>
-\</td>
-\<td width="25%" align="center">
-\<sub>03\</sub>\<br/>
-\*\*EVALUATE\*\*
-\<br/>\<sub>Establish baselines and inspect results.\</sub>
-\</td>
-\<td width="25%" align="center">
-\<sub>04\</sub>\<br/>
-\*\*ITERATE\*\*
-\<br/>\<sub>Identify limitations and improve.\</sub>
-\</td>
-\</tr>
-\</table>
-
-I particularly enjoy projects that require more than simply connecting existing libraries — understanding model architectures, implementing components, investigating failure cases and making meaningful comparisons.
-
----
-
-\<sub>PATCH 04 // CURRENT INTERESTS\</sub>
-
-## What's on the Radar
-
-- **Language Models:** Transformer architectures, efficient fine-tuning and model evaluation.
-- **Retrieval Systems:** Better retrieval, contextual relevance and grounded generation.
-- **Computer Vision:** Visual representation learning, tracking and depth estimation.
-- **ML Engineering:** Reproducibility, robust pipelines, testing and deployment.
-
----
-
-\<sub>PATCH 05 // OUTSIDE THE SYSTEM\</sub>
-
-## A Little Beyond Code
-
-Reading, writing, visual design and exploring ideas that have nothing to do with machine learning.
-
-I enjoy building things in general — whether that's an intelligent system, a visual concept or something entirely handmade.
-
-Curiosity tends to find its way into everything I do.
-
----
-
-\<table>
-\<tr>
-\<td valign="middle">
-
-\<sub>OP-DEV // OPEN CHANNEL\</sub>
-
-## Have something interesting to build?
-
-Interested in AI/ML internships, engineering opportunities, research collaborations and projects involving NLP, LLMs or Computer Vision.
-
-**Let's talk.**
-
-[arwasalujiwork@gmail.com](mailto\:arwasalujiwork@gmail.com)
-
-\</td>
-\<td align="center" valign="middle" width="32%">
-
-\<a href="mailto\:arwasalujiwork\@gmail.com">
-\<img src="[https://img.shields.io/badge/INITIATE_CONTACT-F36B3B?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/INITIATE_CONTACT-F36B3B?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
-
-\<br/>\<br/>
-
-\<a href="[https://linkedin.com/in/arwasalujiwala/](https://linkedin.com/in/arwasalujiwala/)">
-\<img src="[https://img.shields.io/badge/CONNECT_ON_LINKEDIN-36BFD1?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-36BFD1?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
-
-\</td>
-\</tr>
-\</table>
-
-\<div align="center">
-
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0B1015&height=55&section=footer&text=END%20OF%20TRANSMISSION%20%2F%2F%20AS-001&fontSize=11&fontColor=36BFD1](https://capsule-render.vercel.app/api?type=rect\&color=0B1015\&height=55\&section=footer\&text=END%20OF%20TRANSMISSION%20%2F%2F%20AS-001\&fontSize=11\&fontColor=36BFD1)" width="100%" />
-
-\<sub>CURIOUS BY NATURE. ANALYTICAL BY HABIT. BUILDING BY CHOICE.\</sub>
-
-\</div>
+</details>
